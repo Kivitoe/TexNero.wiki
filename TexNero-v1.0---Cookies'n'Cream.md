@@ -7,4 +7,4 @@
 * Help.txt guide
 
 ***
-<N/A- Previous - Next -N/A>
+N/A Previous - Next N/A
